@@ -19,8 +19,8 @@
 ***
 
 # PHASE IV
-* 
-*
+* Creating API gateways for POST and GET requestsd
+* Implement JWT token for login
 
 ***
 
