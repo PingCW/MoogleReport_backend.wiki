@@ -1,1 +1,2 @@
--
+* Encapsulation module for encrypting RSA ciphertext, AES ciphertext, and HMAC tag into JSON object 
+* Decapsulation module for decrypting JSON object into RSA ciphertext, AES ciphertext, and HMAC tag to retrieve message using private key
