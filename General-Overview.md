@@ -26,4 +26,4 @@
 ***
 
 # PHASE V
-* Under construction
+* Connecting client-side with server-side
