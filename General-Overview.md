@@ -26,4 +26,5 @@
 ***
 
 # PHASE V
-* Connecting client-side with server-side
+* Connecting front-end and back-end
+* Let the client-side make API calls to server-side to post and retrieve messages
